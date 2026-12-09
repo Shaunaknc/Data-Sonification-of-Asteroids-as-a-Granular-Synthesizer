@@ -23,8 +23,8 @@ of the minimum to the maximum.
 To process the data of H (brightness), we are actually subtracting the selected data from the maximum of the given field and then dividing by the range of the minimum and 
 maximum and then multiplying by -1. 
 
-We then process this data in Python to generate a tabular score in the form of an ASCII coded string. 
+We then process this data in Python to generate a tabular score in the form of an ASCII coded string, this is the DATA FILES processing to score python file.
 
-We then play this score into an instrument that plays a mono wav file with affect reverb. 
+We then play this score into an instrument that plays a mono wav file with affect reverb, which is the CSOUND interface file.
 
-This sonification is treated as a granular synthesizer, as the source audio is a short-duration event, with each event being different reverberation values and amplitudes.
+This sonification was mostly treated as a granular synthesizer, as the source audio is a short-duration event, with each event being different reverberation values and amplitudes.
